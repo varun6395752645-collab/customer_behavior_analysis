@@ -1,92 +1,160 @@
-# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
-This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
 
-This project is perfect for:
-- 📊 Data Analyst aspirants who want to build a strong **Portfolio Project** for interviews and LinkedIn
-- 📚 Anyone learning Python, SQL, and Power BI
-- 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
+# 🛍️ Customer Shopping Behavior Analysis
 
-# **🎥 Watch this [YouTube video](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3) to implement the full project from scratch:**  
-[![Advanced Data Analysis Portfolio Project using Retail Customer Data](https://github.com/user-attachments/assets/abbb6371-a0b2-4bec-a304-7c7da98658b6)](https://www.youtube.com/watch?v=x8dfQkKTyP0&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=2)
-🔗 *Link to Video:* [Watch on Youtube](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3)
-
+An end-to-end Data Analytics project focused on understanding customer purchasing patterns, spending behavior, product preferences, and subscription trends using **Python, SQL (PostgreSQL), and Power BI**.
 
 ## 📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
 
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+This project analyzes **3,900 customer purchase records** to identify meaningful business insights and understand customer shopping behavior.
 
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+The objective is to transform raw transactional data into actionable insights that can help businesses improve customer retention, optimize product strategies, and make data-driven decisions.
 
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+## 🎯 Business Objectives
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+- Analyze customer purchasing and spending patterns.
+- Compare revenue across different customer segments.
+- Identify top-rated and most-purchased products.
+- Understand the impact of discounts on purchasing behavior.
+- Analyze subscriber vs. non-subscriber behavior.
+- Segment customers based on purchase history.
+- Build an interactive Power BI dashboard.
 
-![Project Workflow](https://github.com/user-attachments/assets/8bbd5dc9-eb6c-40c1-8f19-c08b4107f654)
+## 🗂️ Dataset Overview
 
-## 🛠️ How to Use This Project
+| Description | Details |
+|---|---|
+| Total Records | 3,900 |
+| Total Columns | 18 |
+| Missing Values | 37 (Review Rating) |
+| Data Type | Customer Transaction Data |
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
+### Key Features
+- Customer Demographics: Age, Gender, Location
+- Purchase Information: Item, Category, Purchase Amount
+- Shopping Behavior: Discounts, Previous Purchases, Purchase Frequency
+- Customer Feedback: Review Rating
+- Subscription Information: Subscription Status
 
-    This file contains:
+## 🛠️ Tools & Technologies
 
-      - Data Import
+| Tool | Purpose |
+|---|---|
+| Python | Data Cleaning and EDA |
+| Pandas | Data Manipulation |
+| NumPy | Numerical Operations |
+| PostgreSQL | Database Management and SQL Analysis |
+| SQL | Business Data Analysis |
+| Power BI | Interactive Dashboard and Visualization |
+| Jupyter Notebook | Development Environment |
 
-      - Data exploration
+## 🔄 Project Workflow
 
-      - Data cleaning
+### 1. Data Loading & Exploration (Python)
 
-      - Connection to SQL Database
-  
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
+- Imported the dataset using Pandas.
+- Explored dataset structure using `info()` and `describe()`.
+- Identified missing values and checked data consistency.
 
-      - Create a database in SQL
+### 2. Data Cleaning & Preparation
 
-      - Run Python code to load data into SQL database
-  
-      - Open **customer_behavior_sql_queries.sql**
-  
-      - Answer Business Questions using SQL Queries 
-      
-4. **Connect the SQL Database to Power BI**
+- Handled 37 missing values in the Review Rating column using category-wise median imputation.
+- Standardized column names into snake_case format.
+- Created an `age_group` column using customer age.
+- Created a `purchase_frequency_days` column.
+- Checked redundancy between `discount_applied` and `promo_code_used`.
+- Removed the redundant `promo_code_used` column.
 
-      - Open **customer_behavior_dashboard.pbix**
-   
-      - Create interactive dashboard in Power BI
-  
-6. **Create Project Report and Presentation**
+### 3. Database Integration (PostgreSQL)
 
-      - Create project report
-   
-      - Build presentation deck using Gamma AI
-  
-7. **Follow along with the YouTube video for full walkthrough. 👨‍💼**
+- Connected Python with PostgreSQL.
+- Loaded the cleaned Pandas DataFrame into the database.
+- Used SQL queries to perform business analysis.
 
+### 4. SQL Business Analysis
 
-## 📜 License
+Performed the following business analyses:
 
-MIT — feel free to fork, star, and use in your portfolio.
+1. Revenue by Gender
+2. High-Spending Discount Users
+3. Top 5 Products by Average Rating
+4. Shipping Type Comparison
+5. Subscribers vs. Non-Subscribers
+6. Discount-Dependent Products
+7. Customer Segmentation (New, Returning, Loyal)
+8. Top 3 Products per Category
+9. Repeat Buyers & Subscription Analysis
+10. Revenue by Age Group
 
-## 👨‍💻 About the Author
-Hey, I’m Amlan Mohanty, a Data Analyst & Content Creator.
-I break down complex data topics into simple, practical content that actually helps you land a job.
+### 5. Power BI Dashboard
 
- ### 🚀 Stay Connected & Join my Data Community
-If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
+Developed an interactive Customer Behavior Dashboard featuring:
 
-🎥 YouTube: [Amlan Mohanty](https://www.youtube.com/@amlanmohanty1)
-- Beginner-friendly tutorials, real-world projects, job and career advice
+- Total Customers
+- Average Purchase Amount
+- Average Review Rating
+- Customer Subscription Distribution
+- Revenue by Product Category
+- Sales by Product Category
+- Revenue by Age Group
+- Sales by Age Group
 
-📺 Instagram: [datacareerschool](https://www.instagram.com/datacareerschool/)
-- Quick SQL tips, data memes, and behind-the-scenes content
+Interactive filters include subscription status, gender, category, and shipping type.
 
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
-- Let’s connect professionally and grow your data career
+## 📊 Key Business Insights
 
+- **Customer Base:** Analyzed 3,900 customer purchase records.
+- **Gender Analysis:** Male customers generated 157,890 in revenue, while female customers generated 75,191.
+- **Shipping Analysis:** Express shipping customers had a higher average purchase amount (60.48) compared to standard shipping (58.46).
+- **Subscription Analysis:** 1,053 customers were subscribers, while 2,847 were non-subscribers.
+- **Customer Segmentation:** Identified 3,116 loyal customers, 701 returning customers, and 83 new customers.
+- **Product Ratings:** Gloves achieved the highest average product rating of 3.86.
+- **Age Group Analysis:** Young adults contributed the highest revenue among the four age groups.
 
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
+## 💡 Business Recommendations
+
+1. **Boost Subscriptions:** Introduce exclusive benefits and offers to encourage subscription adoption.
+2. **Customer Loyalty Programs:** Reward repeat customers to strengthen customer retention.
+3. **Review Discount Policy:** Evaluate discount strategies to balance sales growth and profitability.
+4. **Product Positioning:** Promote highly rated and best-selling products.
+5. **Targeted Marketing:** Focus marketing campaigns on high-revenue customer segments.
+
+## 📁 Project Structure
+
+```text
+Customer-Shopping-Behavior-Analysis/
+│
+├── README.md
+├── Customer_Shopping_Behavior_Analysis.ipynb
+├── customer_behavior_sql_queries.sql
+├── customer_behavior_dashboard.pbix
+│
+└── Dataset/
+    └── shopping_behavior.csv
+```
+
+*Note: Update the file names above to match your actual GitHub repository files.*
+
+## 🚀 Skills Demonstrated
+
+- Data Cleaning & Data Preprocessing
+- Exploratory Data Analysis (EDA)
+- Python Programming
+- Pandas Data Manipulation
+- SQL Queries & Business Analysis
+- PostgreSQL Database Integration
+- Data Visualization
+- Power BI Dashboard Development
+- Business Insights & Recommendations
+
+## 👨‍💻 Author
+
+**Varun Sharma**
+
+Aspiring Data Analyst | BCA Graduate
+
+- GitHub: [Varun Sharma](https://github.com/varun6395752645-collab)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/varun-sharma-a93927327/)
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
