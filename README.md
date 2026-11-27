@@ -3,6 +3,12 @@
 
 An end-to-end Data Analytics project focused on understanding customer purchasing patterns, spending behavior, product preferences, and subscription trends using **Python, SQL (PostgreSQL), and Power BI**.
 
+## 📸 Project Screenshots
+
+### Power BI Interactive Dashboard
+
+![Customer Behavior Dashboard](images/powerbi-dashboard.png)
+
 ## 📌 Project Overview
 
 This project analyzes **3,900 customer purchase records** to identify meaningful business insights and understand customer shopping behavior.
